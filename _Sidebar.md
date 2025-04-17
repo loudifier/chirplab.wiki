@@ -1,23 +1,23 @@
 [[Home]]
 
-[Quick Start](Quick-Start)
+[[Quick Start]]
 
-[Running and building](Running-and-building)
+[[Running and building]]
 
-[Chirp analysis](Chirp-analysis)
+[[Chirp analysis]]
 
-[Measurement noise floor](Measurement-noise-floor)
+[[Measurement noise floor]]
 
 <details>
 <summary>[[Measurements]]</summary>
 
-- [Frequency Response](Frequency-Response)
-- [Harmonic Distortion](Harmonic-Distortion)
-- [Phase-Response](Phase-Response)
-- [Group Delay](Group-Delay)
-- [Impulse Response](Impulse-Response)
-- [Tracking Filter](Tracking-Filter)
-- [Residual Distortion](Residual-Distortion)
+- [[Frequency Response]]
+- [[Harmonic Distortion]]
+- [[Phase Response]]
+- [[Group Delay]]
+- [[Impulse Response]]
+- [[Tracking Filter]]
+- [[Residual Distortion]]
 </details>
 
 <details>
