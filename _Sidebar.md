@@ -19,3 +19,17 @@
 - [Tracking Filter](Tracking-Filter)
 - [Residual Distortion](Residual-Distortion)
 </details>
+
+<details>
+<summary>
+
+[Code structure](contributing-and-code)
+
+</summary>
+
+- [[chirplab.py]]
+- [[CLProject]]
+- [[CLMeasurements]]
+- [[CLAnalysis]]
+- [[CLGui]]
+</details>
