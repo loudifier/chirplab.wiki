@@ -1,14 +1,17 @@
-<ul>
-<li>Home
-<li>Quick-Start</li>
-<li>Running-and-building</li>
-<li>Measurements</li>
-    <ul>
-    <li>Frequency-Response</li>
-    <li>Harmonic-Distortion</li>
-    <li>Phase-Response</li>
-    <li>Group-Delay</li>
-    <li>Impulse-Response</li>
-    <li>Tracking-Filter</li>
-    <li>Residual-Distortion</li>
-    <ul>
+[[Home]]
+
+[Quick Start](Quick-Start)
+
+[Running and building](Running-and-building)
+
+<details>
+<summary>[[Measurements]]</summary>
+
+- [Frequency Response](Frequency-Response)
+- [Harmonic Distortion](Harmonic-Distortion)
+- [Phase-Response](Phase-Response)
+- [Group Delay](Group-Delay)
+- [Impulse Response](Impulse-Response)
+- [Tracking Filter](Tracking-Filter)
+- [Residual Distortion](Residual-Distortion)
+</details>
