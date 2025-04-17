@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary>[Code structure](Code-structure)</summary>
+<summary>[[Code structure]]</summary>
 
 - [[chirplab.py]]
 - [[CLProject]]
