@@ -1,17 +1,18 @@
 # Quick Start
 
-- Download the latest release zip file. This guide assumes you are using Chirplab on Windows. For Linux or Mac, see [Running and Building]
-- Extract the zip file and run chirplab.exe
+- Download the latest release zip file. This guide assumes you are using Chirplab on Windows. For Linux or Mac, see [Running and Building](Running-and-Building)
+- Extract the entire `chirplab` folder from the zip file and run `chirplab.exe`
 - The Chirplab GUI will open a default new project
 
 ### Quick-est start
-1. Click through the tabs along the tab bar at the top of the GUI window to explore a few basic measurements in the default new project with the example response file
-2. Go to the Chirp Stimulus/Response tab, expand the Input and Output sections, and set them both to 'Device' input mode
-3. Adjust your system speaker volume to a medium level
-4. Click 'Play and Capture' near the bottom of the Input section. After a few seconds you should hear a chirp from your speakers and the graph on the right will update
-5. Click through the measurements again and you should see the measurement results for a chirp from your default system speakers to your default system microphone
+1. Click through the tabs along the tab bar at the top of the GUI window to explore a few basic measurements in the default new project with measurement results for the example response file
+2. Go to the Chirp Stimulus/Response tab
+3. Expand the Input and Output sections, and set them both to 'Device' input mode
+4. Adjust your system speaker volume to a medium level
+5. Click 'Play and Capture' near the bottom of the Input section. After a few seconds you should hear a chirp from your speakers and the graph on the right will update
+6. Click through the measurements again and you should see the measurement results for a chirp from your default system speakers to your default system microphone
 
-[numbered screenshot]
+![Quick-est start](img/quick-est.png)
 
 <br>
 
@@ -22,7 +23,7 @@
 - A configuration panel on the left
 - A graph on the right
 
-[gui screenshot]
+![Chirplab window](img/gui_chirp-tab.png)
 
 <br>
 
@@ -47,7 +48,7 @@ showing the chirp stimulus signal, the detected response from the input file, an
     - Input calibration settings let you set conversion factors to output measurement data in acoustic or electrical units. Unless you know your microphone and/or interface acoustic/electrical sensitivity or have a reliable way to calibrate your input it is recommended to output data in digital (dBFS) or relative (dB/%) units
     - You can also re-analyze the input file (useful when the input file has been overwritten by a new recording) or trigger a new input device capture through the Measurement menu or pressing F5
 
-[chirp tab panel
+![Chirp tab panel](img/chirp-panel.png)
 
 <br>
 
@@ -56,12 +57,12 @@ showing the chirp stimulus signal, the detected response from the input file, an
 - The chirp signal detected in the input signal
 - A sample of the idle channel noise will be included if there is enough time before the detected chirp signal in the input file or sound card capture. This noise sample is used by measurements to estimate the effective noise floor for individual measurements in the project. See [noise floor estimation] for a detailed explanation
 
-[chirp tab graph]
+![Chirp tab graph](img/chirp-graph.png)
 
 <br>
 
 ### Each measurement in the project can be selected from the other tabs in the tab bar
-[tab bar]
+![Tab bar](img/tab-bar.png)
 
 <br>
 
@@ -75,7 +76,7 @@ showing the chirp stimulus signal, the detected response from the input file, an
         - The number of output points, and the spacing between the points, usually defaulting to 12 proportionally-spaced points per octave (120 points for a range of 20-20kHz)
     - See individual [measurement descriptions] for explanations of the measurement parameters, output options, and how the measurements are derived from the input chirp signal
 
-[frequency response]
+![Frequency Response measurement](img/gui_fr.png)
 
 <br>
 
@@ -85,7 +86,7 @@ showing the chirp stimulus signal, the detected response from the input file, an
 - To reorder measurements, click and drag the measurement tab in the tab bar
 - If you want to reuse an individual measurement with another Chirplab project, use the menu bar and navigate to Measurement > Save Measurement Preset to save the measurement parameters and output settings as a Chirplab Measurement file (.clm). To use a previously saved measurement file with the current project use the menu bar and navigate to Measurement > Add Measurement From Preset
 
-[screenshot of measurements, plus tab, menu, and dialog]
+![Measurement menu](img/measure-menu.png)
 
 <br>
 
@@ -94,8 +95,9 @@ showing the chirp stimulus signal, the detected response from the input file, an
 - In the save file dialog, the default file type will save the output data from the measurement. This data will usually be a .csv file with the frequency points and output data points matching the measurement output settings. Some measurements will have different default output types, like Impulse Response saving a WAV file of the measured impulse response. To include (or exclude) the estimated measurement noise floor with the data output, use the menu bar and check (or uncheck) Measurement > Include Noise Floor in Data Output
 - To save an image of the graph shown on the measurement tab select Graph Image (*.png) in the save dialog type dropdown
 
-[save dialog with file type expanded]
-[csv file]
+![Save measurement data](img/save-data.png)
+
+![CSV data](img/csv-data.png)
 
 <br>
 
@@ -104,4 +106,4 @@ showing the chirp stimulus signal, the detected response from the input file, an
 - Run `chirplab.exe <project file> -c` to process the input file defined in the project file against the measurements in the project file, with the output data being saved to the same directory where the project file is located
 - Run `chirplab.exe -h` to see additional command-line options
 
-[command-line screenshot]
+![Command-line interface](img/cli.png)

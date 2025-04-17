@@ -4,6 +4,10 @@
 
 [Running and building](Running-and-building)
 
+[Chirp analysis](Chirp-analysis)
+
+[Measurement noise floor](Measurement-noise-floor)
+
 <details>
 <summary>[[Measurements]]</summary>
 
