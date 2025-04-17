@@ -1,6 +1,6 @@
 # Quick Start
 
-- Download the latest release zip file. This guide assumes you are using Chirplab on Windows. For Linux or Mac, see [Running and Building](Running-and-Building)
+- Download the [latest release zip file](https://github.com/loudifier/chirplab/releases/latest). This guide assumes you are using Chirplab on Windows. For Linux or Mac, see [Running and Building](Running-and-Building)
 - Extract the entire `chirplab` folder from the zip file and run `chirplab.exe`
 - The Chirplab GUI will open a default new project
 
@@ -84,7 +84,8 @@ showing the chirp stimulus signal, the detected response from the input file, an
 - To add a new measurement, click the '+' tab at the end of the tab bar, use the menu bar and navigate to Measurement > Add Measurement, or press CTRL+A. A dialog box will pop up that lets you select the measurement type and give the measurement a name. The new measurement will be added to the project with default parameters.
 - To remove a measurement, use the menu bar and navigate to Measurement > Remove Current Measurement or press CTRL+R
 - To reorder measurements, click and drag the measurement tab in the tab bar
-- If you want to reuse an individual measurement with another Chirplab project, use the menu bar and navigate to Measurement > Save Measurement Preset to save the measurement parameters and output settings as a Chirplab Measurement file (.clm). To use a previously saved measurement file with the current project use the menu bar and navigate to Measurement > Add Measurement From Preset
+- If you want to reuse an individual measurement with another Chirplab project, use the menu bar and navigate to Measurement > Save Measurement Preset to save the measurement parameters and output settings as a Chirplab Measurement file (.clm)
+- To use a previously saved measurement file with the current project use the menu bar and navigate to Measurement > Add Measurement From Preset
 
 ![Measurement menu](img/measure-menu.png)
 
