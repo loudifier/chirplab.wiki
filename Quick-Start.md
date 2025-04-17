@@ -5,6 +5,12 @@
 - The Chirplab GUI will open a default new project
 
 ### Quick-est start
+- Open the Sound properties control panel (press Win+R and run `mmsys.cpl`)
+- Set the default Playback and Recording devices to your desired speaker and microphone
+
+![sound control panel](img/sound-panel.png)
+
+In the Chirplab window:
 1. Click through the tabs along the tab bar at the top of the GUI window to explore a few basic measurements in the default new project with measurement results for the example response file
 2. Go to the Chirp Stimulus/Response tab
 3. Expand the Input and Output sections, and set them both to 'Device' input mode
