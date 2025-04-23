@@ -7,9 +7,9 @@ The Chirplab Frequency Response measurement uses the "[Farina method](Chirp-Anal
 ### Measurement Parameters
 
 **`window_mode`**
-- 'raw`: Do not apply any windowing to the impulse response. The output frequency response will be contaminated by distortion artifacts and will be more succeptible to noise.
-- `windowed`: Manually specify the shape of the impulse response window
-- `adaptive`: Automatically calculate a window for each output frequency point, which tends to reject more noise and reverberation at mid and high frequencies and produces a smoother output that preserves peaks and notches that could be obscured when post-processing the output with a moving average smoothing step. The window time parameters are ignored and the window for each output point will be based on the wavelength, L, of the output frequency, such that `window_start`=L, `fade_in`=L, `window_end`=2*L, and `fade_out`=L. Much slower than using a fixed window, but still reasonably fast for a moderate output resolution.
+- 'raw': Do not apply any windowing to the impulse response. The output frequency response will be contaminated by distortion artifacts and will be more succeptible to noise.
+- 'windowed': Manually specify the shape of the impulse response window
+- 'adaptive': Automatically calculate a window for each output frequency point, which tends to reject more noise and reverberation at mid and high frequencies and produces a smoother output that preserves peaks and notches that could be obscured when post-processing the output with a moving average smoothing step. The window time parameters are ignored and the window for each output point will be based on the wavelength, L, of the output frequency, such that `window_start`=L, `fade_in`=L, `window_end`=2*L, and `fade_out`=L. Much slower than using a fixed window, but still reasonably fast for a moderate output resolution.
 
 <br>
 

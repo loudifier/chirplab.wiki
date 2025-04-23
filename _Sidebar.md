@@ -15,8 +15,7 @@
 
 - [[Frequency Response]]
 - [[Harmonic Distortion]]
-- [[Phase Response]]
-- [[Group Delay]]
+- [[Phase Response and Group Delay]]
 - [[Impulse Response]]
 - [[Tracking Filter]]
 - [[Residual Distortion]]
