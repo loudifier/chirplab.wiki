@@ -2,6 +2,8 @@
 
 [[Quick Start]]
 
+[[Why use Chirplab]]?
+
 [[Running and building]]
 
 [[Chirp analysis]]
@@ -17,6 +19,7 @@
 - [[Harmonic Distortion]]
 - [[Phase Response and Group Delay]]
 - [[Impulse Response]]
+- [[Waterfall]]
 - [[Tracking Filter]]
 - [[Residual Distortion]]
 </details>
