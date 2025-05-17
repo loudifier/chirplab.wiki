@@ -88,7 +88,7 @@ For example, for `rms_unit`='octaves' and `rms_time`=0.083 (1/12 octave), with a
 Output points are specified in this measurement unit. Two different sets of output units can be specified, depending on whether `mode` is 'absolute' or 'relative'
 
 'absolute' units:
-- 'dBFS' or 'FS': Absolute Full Scale digital level of the `measured_signal`, using the "RMS" definition of full scale. For a  `measured_signal` that is typically primarily sinusoidal, a measured RMS level of 0.707FS or -3.01dBFS corresponds to a sine wave that peaks at a digital level of 1.0FS
+- 'dBFS' or 'FS': Absolute Full Scale digital level of the `measured_signal`, using the "true RMS" definition of full scale. For a  `measured_signal` that is typically primarily sinusoidal, a measured RMS level of 0.707FS or -3.01dBFS corresponds to a sine wave that peaks at a digital level of 1.0FS
 - 'Pa' or 'dBSPL': Absolute acoustic Sound Pressure Level of the `reference_signal`, in Pascals or decibels converted from digital measurement using the project's `FS_per_Pa` calibration parameter. dBSPL level is defined as the dB level relative to 20uPa, so 20uPa = 0dBSPL and 1Pa = 94dBSPL.
 - 'V' or 'dBV': Absolute electrical Voltage of the `reference_signal`, converted from digital measurement using the project's `FS_per_V` calibration parameter
 
